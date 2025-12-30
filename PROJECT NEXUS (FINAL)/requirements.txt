@@ -1,0 +1,15 @@
+customtkinter
+opencv-python
+pyzbar
+pillow
+openpyxl
+reportlab
+python-barcode 
+
+   pip install customtkinter
+   pip install opencv-python
+   pip install pyzbar
+   pip install pillow
+   pip install openpyxl
+   pip install reportlab
+   pip install python-barcode
